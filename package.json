@@ -1,0 +1,9 @@
+{
+  "name": "remote-max-core",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": { "test": "vitest run", "typecheck": "tsc --noEmit" },
+  "dependencies": { "@capacitor/core": "^7.6.9" },
+  "devDependencies": { "typescript": "^7.0.2", "vitest": "^5.0.2" }
+}
